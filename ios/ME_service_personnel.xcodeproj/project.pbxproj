@@ -14,6 +14,11 @@
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
 		7699B88040F8A987B510C191 /* libPods-ME_service_personnel-ME_service_personnelTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-ME_service_personnel-ME_service_personnelTests.a */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		AA3B12C15BFD4866BC9C13BC /* Inter-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6A8444BA78474B1484E58EFF /* Inter-Italic.ttf */; };
+		1628FC3C4F85464E97EBF11D /* Inter.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C114C3650EC04632A93D94A7 /* Inter.ttf */; };
+		ADC6D5FC626C464CBA023AB0 /* Roboto-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ADCB4E5B396D4FB48731107F /* Roboto-Italic.ttf */; };
+		24C2CCC07F36424EAC171EA5 /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C2328E4ECCEA4AF19FCC3793 /* Roboto-Regular.ttf */; };
+		656EFE3734A141BD8847050E /* Fonts.js in Resources */ = {isa = PBXBuildFile; fileRef = 7068F149CFBE46E6B0262293 /* Fonts.js */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,7 +41,7 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ME_service_personnel/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ME_service_personnel/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ME_service_personnel/main.m; sourceTree = "<group>"; };
-	    13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ME_service_personnel/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ME_service_personnel/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		19F6CBCC0A4E27FBF8BF4A61 /* libPods-ME_service_personnel-ME_service_personnelTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ME_service_personnel-ME_service_personnelTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B4392A12AC88292D35C810B /* Pods-ME_service_personnel.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ME_service_personnel.debug.xcconfig"; path = "Target Support Files/Pods-ME_service_personnel/Pods-ME_service_personnel.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-ME_service_personnel.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ME_service_personnel.release.xcconfig"; path = "Target Support Files/Pods-ME_service_personnel/Pods-ME_service_personnel.release.xcconfig"; sourceTree = "<group>"; };
@@ -45,6 +50,11 @@
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ME_service_personnel/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		89C6BE57DB24E9ADA2F236DE /* Pods-ME_service_personnel-ME_service_personnelTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ME_service_personnel-ME_service_personnelTests.release.xcconfig"; path = "Target Support Files/Pods-ME_service_personnel-ME_service_personnelTests/Pods-ME_service_personnel-ME_service_personnelTests.release.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		6A8444BA78474B1484E58EFF /* Inter-Italic.ttf */ = {isa = PBXFileReference; name = "Inter-Italic.ttf"; path = "../Source/Assets/Fonts/Inter-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C114C3650EC04632A93D94A7 /* Inter.ttf */ = {isa = PBXFileReference; name = "Inter.ttf"; path = "../Source/Assets/Fonts/Inter.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ADCB4E5B396D4FB48731107F /* Roboto-Italic.ttf */ = {isa = PBXFileReference; name = "Roboto-Italic.ttf"; path = "../Source/Assets/Fonts/Roboto-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C2328E4ECCEA4AF19FCC3793 /* Roboto-Regular.ttf */ = {isa = PBXFileReference; name = "Roboto-Regular.ttf"; path = "../Source/Assets/Fonts/Roboto-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7068F149CFBE46E6B0262293 /* Fonts.js */ = {isa = PBXFileReference; name = "Fonts.js"; path = "../Source/Assets/Fonts/Fonts.js"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -124,6 +134,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				F74A256608EC410DB437FFAD /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -149,6 +160,19 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		F74A256608EC410DB437FFAD /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				6A8444BA78474B1484E58EFF /* Inter-Italic.ttf */,
+				C114C3650EC04632A93D94A7 /* Inter.ttf */,
+				ADCB4E5B396D4FB48731107F /* Roboto-Italic.ttf */,
+				C2328E4ECCEA4AF19FCC3793 /* Roboto-Regular.ttf */,
+				7068F149CFBE46E6B0262293 /* Fonts.js */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -245,6 +269,11 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				AA3B12C15BFD4866BC9C13BC /* Inter-Italic.ttf in Resources */,
+				1628FC3C4F85464E97EBF11D /* Inter.ttf in Resources */,
+				ADC6D5FC626C464CBA023AB0 /* Roboto-Italic.ttf in Resources */,
+				24C2CCC07F36424EAC171EA5 /* Roboto-Regular.ttf in Resources */,
+				656EFE3734A141BD8847050E /* Fonts.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
